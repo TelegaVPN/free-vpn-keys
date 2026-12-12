@@ -1,0 +1,662 @@
+{
+  "outbounds": [
+    {
+      "default": "Auto-Best",
+      "outbounds": [
+        "Auto-Best",
+        "🛡️ Белые списки РФ",
+        "🛡️ Белый список РФ #01 • VLESS (706ms)",
+        "🛡️ Белый список РФ #02 • VLESS (179ms)",
+        "🛡️ Белый список РФ #03 • VLESS (886ms)",
+        "🛡️ Белый список РФ #04 • VLESS (1389ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1642ms)",
+        "🛡️ Белый список РФ #06 • VLESS (2656ms)",
+        "🛡️ Белый список РФ #07 • VLESS (2997ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1543ms)",
+        "🛡️ Белый список РФ #09 • VLESS (1056ms)",
+        "🛡️ Белый список РФ #10 • VLESS (878ms)",
+        "🛡️ Белый список РФ #11 • VLESS (519ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1028ms)",
+        "🛡️ Белый список РФ #13 • VLESS (293ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2107ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3260ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1062ms)",
+        "🛡️ Белый список РФ #17 • VLESS (1651ms)",
+        "🛡️ Белый список РФ #18 • VLESS (753ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1213ms)",
+        "🛡️ Белый список РФ #20 • VLESS (1099ms)",
+        "🛡️ Белый список РФ #21 • VLESS (1442ms)",
+        "🛡️ Белый список РФ #22 • VLESS (1303ms)",
+        "🛡️ Белый список РФ #23 • VLESS (2422ms)",
+        "🛡️ Белый список РФ #24 • VLESS (363ms)"
+      ],
+      "tag": "proxy",
+      "type": "selector"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (706ms)",
+        "🛡️ Белый список РФ #02 • VLESS (179ms)",
+        "🛡️ Белый список РФ #03 • VLESS (886ms)",
+        "🛡️ Белый список РФ #04 • VLESS (1389ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1642ms)",
+        "🛡️ Белый список РФ #06 • VLESS (2656ms)",
+        "🛡️ Белый список РФ #07 • VLESS (2997ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1543ms)",
+        "🛡️ Белый список РФ #09 • VLESS (1056ms)",
+        "🛡️ Белый список РФ #10 • VLESS (878ms)",
+        "🛡️ Белый список РФ #11 • VLESS (519ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1028ms)",
+        "🛡️ Белый список РФ #13 • VLESS (293ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2107ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3260ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1062ms)",
+        "🛡️ Белый список РФ #17 • VLESS (1651ms)",
+        "🛡️ Белый список РФ #18 • VLESS (753ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1213ms)",
+        "🛡️ Белый список РФ #20 • VLESS (1099ms)",
+        "🛡️ Белый список РФ #21 • VLESS (1442ms)",
+        "🛡️ Белый список РФ #22 • VLESS (1303ms)",
+        "🛡️ Белый список РФ #23 • VLESS (2422ms)",
+        "🛡️ Белый список РФ #24 • VLESS (363ms)"
+      ],
+      "tag": "Auto-Best",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "interval": "300s",
+      "outbounds": [
+        "🛡️ Белый список РФ #01 • VLESS (706ms)",
+        "🛡️ Белый список РФ #02 • VLESS (179ms)",
+        "🛡️ Белый список РФ #03 • VLESS (886ms)",
+        "🛡️ Белый список РФ #04 • VLESS (1389ms)",
+        "🛡️ Белый список РФ #05 • VLESS (1642ms)",
+        "🛡️ Белый список РФ #06 • VLESS (2656ms)",
+        "🛡️ Белый список РФ #07 • VLESS (2997ms)",
+        "🛡️ Белый список РФ #08 • VLESS (1543ms)",
+        "🛡️ Белый список РФ #09 • VLESS (1056ms)",
+        "🛡️ Белый список РФ #10 • VLESS (878ms)",
+        "🛡️ Белый список РФ #11 • VLESS (519ms)",
+        "🛡️ Белый список РФ #12 • VLESS (1028ms)",
+        "🛡️ Белый список РФ #13 • VLESS (293ms)",
+        "🛡️ Белый список РФ #14 • VLESS (2107ms)",
+        "🛡️ Белый список РФ #15 • VLESS (3260ms)",
+        "🛡️ Белый список РФ #16 • VLESS (1062ms)",
+        "🛡️ Белый список РФ #17 • VLESS (1651ms)",
+        "🛡️ Белый список РФ #18 • VLESS (753ms)",
+        "🛡️ Белый список РФ #19 • VLESS (1213ms)",
+        "🛡️ Белый список РФ #20 • VLESS (1099ms)",
+        "🛡️ Белый список РФ #21 • VLESS (1442ms)",
+        "🛡️ Белый список РФ #22 • VLESS (1303ms)",
+        "🛡️ Белый список РФ #23 • VLESS (2422ms)",
+        "🛡️ Белый список РФ #24 • VLESS (363ms)"
+      ],
+      "tag": "🛡️ Белые списки РФ",
+      "tolerance": 50,
+      "type": "urltest",
+      "url": "https://cp.cloudflare.com/generate_204"
+    },
+    {
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #01 • VLESS (706ms)",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru"
+      },
+      "transport": {
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "82.148.230.249",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #02 • VLESS (179ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8",
+          "short_id": "ae003b493b7cb759"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "308e77f3-497c-44e9-bdd7-fef91bde53ac"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "3.16.49.81",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #03 • VLESS (886ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w",
+          "short_id": "4225256f"
+        },
+        "server_name": "www.speedtest.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "a3277de0-392b-4a9d-baad-17e60cf159b4"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "163.128.99.186",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #04 • VLESS (1389ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "short_id": "52cec7b7cc6880ad"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e"
+    },
+    {
+      "server": "31.59.169.173",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #05 • VLESS (1642ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
+          "short_id": "f3893dce87b95694"
+        },
+        "server_name": "31-59-169-173.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "grpc",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    },
+    {
+      "server": "84.75.64.115",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #06 • VLESS (2656ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+          "short_id": "e1fe01eaac657173"
+        },
+        "server_name": "55661dt.nl9.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "161.97.160.224",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #07 • VLESS (2997ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+          "short_id": ""
+        },
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "151.241.173.112",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #08 • VLESS (1543ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk",
+          "short_id": "8a8fb1485bee7c6b"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "1e938e70-de83-4ab3-94dd-7413e5341366"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "38.76.150.25",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #09 • VLESS (1056ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA",
+          "short_id": "b55cf7eaff554a3d"
+        },
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "8d87ed9f-5bca-4414-ad98-34ed9ffc7c21"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "163.128.98.104",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #10 • VLESS (878ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+          "short_id": "147ee475565ba91c"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "163.128.98.245",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #11 • VLESS (519ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM",
+          "short_id": "f85930b7b7fd1b57"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b"
+    },
+    {
+      "server": "153.56.229.81",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #12 • VLESS (1028ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
+          "short_id": "e8295d03424ff37a"
+        },
+        "server_name": "4d4f0et.ee5.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "63752397-93b6-4508-960e-d02af372e220"
+    },
+    {
+      "server": "217.60.30.216",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #13 • VLESS (293ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "itwNAQkP0QD5oShKeR8LDWG7mVWU4ncOHrPG6tfaxns",
+          "short_id": "9d05fddce9180777"
+        },
+        "server_name": "zaermkrqrd.blog-forme.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "9acefc01-f649-42f8-a09e-9d62414f140b"
+    },
+    {
+      "server": "199.19.77.70",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #14 • VLESS (2107ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ",
+          "short_id": "dcbb9788acdda38b"
+        },
+        "server_name": "b99f90x.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984"
+    },
+    {
+      "server": "153.56.228.241",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #15 • VLESS (3260ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
+        },
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    },
+    {
+      "server": "84.75.64.190",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #16 • VLESS (1062ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
+          "short_id": "d3bd772514c87d28"
+        },
+        "server_name": "717252g.nl8.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "204adda7e3da",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #17 • VLESS (1651ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "116.206.93.33",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #18 • VLESS (753ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+          "short_id": "9b395e284c122848"
+        },
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "85.208.86.249",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #19 • VLESS (1213ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
+          "short_id": "ce4cd8d433634055"
+        },
+        "server_name": "user-ru24.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "37.228.117.66",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #20 • VLESS (1099ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
+          "short_id": "0ce2fa2646efd228"
+        },
+        "server_name": "city-notes.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "6eceedt.tr2.safetunn.shop",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #21 • VLESS (1442ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
+        },
+        "server_name": "6eceedt.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989"
+    },
+    {
+      "server": "ab9f61x.de27.hopnode.icu",
+      "server_port": 443,
+      "tag": "🛡️ Белый список РФ #22 • VLESS (1303ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s",
+          "short_id": "e7679b0c4e887974"
+        },
+        "server_name": "ab9f61x.de27.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    },
+    {
+      "server": "95.81.123.150",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #23 • VLESS (2422ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "short_id": "11fabcaec9235f38"
+        },
+        "server_name": "make-academy.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "82.40.62.137",
+      "server_port": 8443,
+      "tag": "🛡️ Белый список РФ #24 • VLESS (363ms)",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+          "short_id": "52c92aac1925af3b"
+        },
+        "server_name": "pl.illusion-vpn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "d7111544-b755-5ee9-9e1e-97faf99bc6a0"
+    },
+    {
+      "tag": "direct",
+      "type": "direct"
+    },
+    {
+      "tag": "block",
+      "type": "block"
+    },
+    {
+      "tag": "dns-out",
+      "type": "dns"
+    }
+  ],
+  "route": {
+    "auto_detect_interface": true,
+    "final": "proxy",
+    "rules": [
+      {
+        "outbound": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "geoip": [
+          "private"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geosite": [
+          "category-ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geoip": [
+          "ru"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "domain_suffix": [
+          ".ru",
+          ".su",
+          ".xn--p1ai",
+          "yandex.ru",
+          "yandex.net",
+          "ya.ru",
+          "vk.com",
+          "vk.ru",
+          "ok.ru",
+          "mail.ru",
+          "sberbank.ru",
+          "sber.ru",
+          "tbank.ru",
+          "tinkoff.ru",
+          "gosuslugi.ru",
+          "mos.ru",
+          "kinopoisk.ru",
+          "dzen.ru"
+        ],
+        "outbound": "direct"
+      }
+    ]
+  }
+}
